@@ -417,6 +417,8 @@ Older adults exhibit **anabolic resistance** — a blunted MPS response to the s
 
 - **[OpenPowerlifting](https://www.openpowerlifting.org/)** — comprehensive database of competitive powerlifting results; useful for age-graded and gender-adjusted strength comparisons
 
+- **[LiftCalcLab](https://liftcalclab.com/)** — free, no-login strength training calculator suite (4-formula 1RM, unbounded DP barbell plate loader, RPE/RIR table, DOTS / IPF GL / Wilks 2.0, and OpenPowerlifting CC0-derived strength standards) with documented formulas and validation methodology
+
 ### Programming Calculators
 
 - **[VDOT-equivalent Strength Standards](https://www.exrx.net/Testing/WeightLifting/StrengthStandards)** — ExRx strength standards across 5 categories (untrained to elite) for major compound lifts
